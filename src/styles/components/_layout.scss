@@ -8,6 +8,11 @@
   border-bottom: 1px solid $color-border;
 }
 
+.site-header {
+  position: relative;
+  z-index: 20;
+}
+
 .site-header__inner,
 .site-footer__inner {
   align-items: center;
@@ -93,9 +98,34 @@
 }
 
 @media (max-width: $breakpoint-mobile) {
-  // Navigation is hidden at the mobile breakpoint until menu interaction is added.
+  // Navigation becomes an accessible dropdown on small screens.
   .site-header__nav {
     display: none;
+  }
+
+  .site-header__nav--open {
+    background: $color-surface;
+    border: 1px solid $color-border;
+    border-radius: 8px;
+    box-shadow: 0 12px 32px rgba($color-heading, 0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    left: $space-2;
+    padding: $space-1;
+    position: absolute;
+    right: $space-2;
+    top: calc(100% - $space-1);
+  }
+
+  .site-header__nav--open a {
+    border-radius: 6px;
+    padding: $space-2;
+  }
+
+  .site-header__nav--open a:hover,
+  .site-header__nav--open a.active {
+    background: rgba($color-primary, 0.08);
   }
 
   .site-header__menu {
