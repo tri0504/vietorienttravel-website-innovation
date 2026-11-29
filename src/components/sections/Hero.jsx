@@ -6,8 +6,7 @@ export function Hero() {
   return (
     <section
       className="hero"
-      // Keep the future Vietnam photograph replaceable without changing the component structure.
-      style={{ '--hero-image': "url('/media/destinations/vietnam/hero-vietnam.jpg')" }}
+      style={{ '--hero-image': "url('/media/views/fd9e9712-c9f3-40b9-ae67-0a358546ef15.jpeg')" }}
       aria-labelledby="hero-title"
     >
       {/* The overlay stays separate from the content so readability can be adjusted in SCSS. */}

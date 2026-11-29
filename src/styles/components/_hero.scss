@@ -7,12 +7,12 @@
   align-items: center;
   background-color: $color-primary;
   background-image: var(--hero-image, none);
-  background-position: center;
+  background-position: 68% center;
   background-repeat: no-repeat;
   background-size: cover;
   display: flex;
   isolation: isolate;
-  min-height: clamp(560px, 78vh, 820px);
+  min-height: clamp(480px, 72vh, 620px);
   overflow: hidden;
   position: relative;
 }
@@ -93,7 +93,7 @@
 
 @media (max-width: $breakpoint-tablet) {
   .hero {
-    background-position: 62% center;
+    background-position: 68% center;
   }
 
   .hero h1 {
@@ -104,8 +104,8 @@
 
 @media (max-width: $breakpoint-mobile) {
   .hero {
-    background-position: 64% center;
-    min-height: 620px;
+    background-position: 72% center;
+    min-height: 520px;
   }
 
   .hero__overlay {
