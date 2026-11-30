@@ -3,6 +3,7 @@ import { Hero } from '../components/sections/Hero.jsx';
 import { ClassicItinerariesTeaser } from '../components/sections/ClassicItinerariesTeaser.jsx';
 import { Destinations } from '../components/sections/Destinations.jsx';
 import { WhyTravelWithViet } from '../components/sections/WhyTravelWithViet.jsx';
+import { MeetViet } from '../components/sections/MeetViet.jsx';
 
 export function HomePage() {
   return (
@@ -12,6 +13,7 @@ export function HomePage() {
       <WhyTravelWithViet />
       <Destinations />
       <ClassicItinerariesTeaser />
+      <MeetViet />
     </div>
   );
 }
