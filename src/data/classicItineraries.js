@@ -1,5 +1,11 @@
 // Historical itinerary examples curated from Tours-updated.doc.
 // These records are reference material, not confirmation of current tour availability.
+export const featuredClassicItinerarySlugs = [
+  'vietnam-gourmet-journey',
+  'bike-the-mekong-delta',
+  'hiking-and-discovering-the-tonkinese-alps',
+];
+
 export const classicItineraries = [
   {
     slug: 'vietnam-gourmet-journey',

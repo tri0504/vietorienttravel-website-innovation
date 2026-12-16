@@ -16,9 +16,9 @@ export function ItineraryDetailPage() {
     <div className="itinerary-detail-page">
       <Container>
         <nav className="itinerary-detail__breadcrumb" aria-label="Breadcrumb">
-          <Link to="/classic-itineraries">
+          <Link to="/experiences#sample-journeys">
             <ArrowLeft size={16} aria-hidden="true" />
-            Classic itineraries
+            Sample journeys
           </Link>
           <span aria-hidden="true">/</span>
           <span>{itinerary.title}</span>

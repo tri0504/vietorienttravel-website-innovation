@@ -1,10 +1,22 @@
 // Experience listing page built from the shared experience data.
+import { useEffect } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { Button } from '../components/ui/Button.jsx';
 import { Container } from '../components/ui/Container.jsx';
+import { ClassicItineraryCard } from '../components/sections/ClassicItineraryCard.jsx';
+import { classicItineraries, featuredClassicItinerarySlugs } from '../data/classicItineraries.js';
 import { experiences } from '../data/experiences.js';
 
 export function ExperiencesPage() {
+  const sampleItineraries = featuredClassicItinerarySlugs
+    .map((slug) => classicItineraries.find((itinerary) => itinerary.slug === slug))
+    .filter(Boolean);
+
+  useEffect(() => {
+    if (window.location.hash === '#sample-journeys') {
+      document.getElementById('sample-journeys')?.scrollIntoView();
+    }
+  }, []);
+
   return (
     <div className="experiences-page">
       <section className="experiences-page__intro" aria-labelledby="experiences-title">
@@ -17,10 +29,10 @@ export function ExperiencesPage() {
             <p>
               From living heritage to quiet landscapes and meals shared at the local table, the best journeys begin with a feeling rather than a fixed package.
             </p>
-            <Button to="/classic-itineraries" className="experiences-page__link">
-              Explore classic itineraries
+            <a className="button experiences-page__link" href="#sample-journeys">
+              See sample journeys
               <ArrowUpRight size={18} aria-hidden="true" />
-            </Button>
+            </a>
           </div>
         </Container>
       </section>
@@ -48,20 +60,26 @@ export function ExperiencesPage() {
         </Container>
       </section>
 
-      <section className="experiences-page__classic" aria-labelledby="experiences-classic-title">
-        <Container className="experiences-page__classic-inner">
-          <div>
-            <p className="section-eyebrow">A place to begin</p>
-            <h2 id="experiences-classic-title">Explore journeys from our collection.</h2>
-          </div>
-          <div>
+      <section className="experiences-page__journeys" id="sample-journeys" aria-labelledby="experiences-journeys-title">
+        <Container>
+          <div className="experiences-page__journeys-heading">
+            <div>
+              <p className="section-eyebrow">Sample journeys</p>
+              <h2 id="experiences-journeys-title">Ideas shaped by experience.</h2>
+            </div>
             <p>
-              Our classic itineraries gather sample routes from VOT&apos;s experience across Vietnam and the wider region. They are starting points for a more personal conversation, not a catalogue of current departures.
+              Drawn from Viet Orient Travel&apos;s historical collection, these journeys are starting points for a
+              conversation—not a catalogue of current departures.
             </p>
-            <Button to="/classic-itineraries" className="experiences-page__classic-link">
-              View classic itineraries
-              <ArrowUpRight size={18} aria-hidden="true" />
-            </Button>
+          </div>
+          <div className="experiences-page__journey-grid">
+            {sampleItineraries.map((itinerary) => (
+              <ClassicItineraryCard
+                key={itinerary.slug}
+                itinerary={itinerary}
+                detailPath={`/classic-itineraries/${itinerary.slug}`}
+              />
+            ))}
           </div>
         </Container>
       </section>

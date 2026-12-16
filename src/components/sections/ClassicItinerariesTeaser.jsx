@@ -2,16 +2,10 @@ import { ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { ClassicItineraryCard } from './ClassicItineraryCard.jsx';
 import { Container } from '../ui/Container.jsx';
-import { classicItineraries } from '../../data/classicItineraries.js';
-
-const featuredSlugs = [
-  'vietnam-gourmet-journey',
-  'bike-the-mekong-delta',
-  'hiking-and-discovering-the-tonkinese-alps',
-];
+import { classicItineraries, featuredClassicItinerarySlugs } from '../../data/classicItineraries.js';
 
 export function ClassicItinerariesTeaser() {
-  const featuredItineraries = featuredSlugs
+  const featuredItineraries = featuredClassicItinerarySlugs
     .map((slug) => classicItineraries.find((itinerary) => itinerary.slug === slug))
     .filter(Boolean);
 
@@ -24,7 +18,7 @@ export function ClassicItinerariesTeaser() {
             <h2 id="classic-itineraries-teaser-title">Journeys Shaped by Experience</h2>
           </div>
           <p>
-            Explore a selection of classic journeys developed through years of travel, local knowledge, and meaningful connections across Vietnam and the region.
+            Explore sample journeys shaped by years of travel, local knowledge, and meaningful connections across Vietnam and the region.
           </p>
         </div>
 
@@ -39,8 +33,8 @@ export function ClassicItinerariesTeaser() {
         </div>
 
         <div className="classic-itineraries-teaser__action">
-          <Link to="/classic-itineraries">
-            Explore Classic Itineraries
+          <Link to="/experiences#sample-journeys">
+            Explore sample journeys
             <ArrowUpRight size={18} aria-hidden="true" />
           </Link>
         </div>
