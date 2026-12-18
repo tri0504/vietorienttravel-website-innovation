@@ -30,13 +30,15 @@ export function MeetViet() {
             </Link>
           </div>
 
-          <figure className="meet-viet__image">
-            <img
-              src="/media/people/viet/legacy photo.jpg"
-              alt="Viet among friends at an informal gathering in Vietnam."
-              loading="lazy"
-            />
-          </figure>
+          <div
+            className="meet-viet__image meet-viet__image-placeholder"
+            role="img"
+            aria-label="Placeholder for Viet's photo"
+          >
+            <span className="meet-viet__placeholder-initial" aria-hidden="true">V</span>
+            <span>Meet Viet</span>
+            <span className="meet-viet__placeholder-note">Photo to be added</span>
+          </div>
         </div>
       </Container>
     </section>

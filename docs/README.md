@@ -203,7 +203,7 @@ Prioritize semantic HTML, correct heading structure, metadata, structured data, 
 
 ## Future Expansion
 
-The architecture should support multilingual content, a blog, CMS integration, inquiry management, interactive maps, image galleries, travel articles, and seasonal landing pages without major architectural changes.
+The architecture should support multilingual content, a blog, CMS integration, inquiry management, interactive maps, image galleries, travel articles, seasonal landing pages, and Google Business Profile reviews refreshed weekly through the API without major architectural changes.
 
 ## Coding Standards
 

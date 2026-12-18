@@ -62,13 +62,31 @@
   min-width: 0;
 }
 
-.meet-viet__image img {
+.meet-viet__image-placeholder {
+  align-items: center;
   aspect-ratio: 1.55;
   border: 1px solid rgba($color-primary, 0.12);
-  display: block;
-  object-fit: cover;
-  object-position: center;
+  border-style: dashed;
+  color: $color-primary;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: $space-4;
+  text-align: center;
   width: 100%;
+}
+
+.meet-viet__placeholder-initial {
+  color: rgba($color-primary, 0.3);
+  font-family: $font-heading;
+  font-size: clamp(5rem, 12vw, 9rem);
+  line-height: 1;
+}
+
+.meet-viet__placeholder-note {
+  color: $color-body;
+  font-size: 0.85rem;
+  margin-top: $space-1;
 }
 
 @media (max-width: $breakpoint-tablet) {
@@ -109,7 +127,7 @@
     margin: 0;
   }
 
-  .meet-viet__image img {
+  .meet-viet__image-placeholder {
     aspect-ratio: 1.7;
   }
 }
