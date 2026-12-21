@@ -93,8 +93,101 @@
 }
 
 .site-footer {
+  background: $color-primary;
   border-bottom: 0;
-  border-top: 1px solid $color-border;
+  border-top: 0;
+  color: rgba($color-surface, 0.78);
+}
+
+.site-footer__inner {
+  display: block;
+  min-height: 0;
+  padding-block: $space-5 $space-3;
+}
+
+.site-footer__main {
+  align-items: start;
+  display: grid;
+  gap: $space-5;
+  grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(160px, 0.7fr));
+}
+
+.site-footer__brand {
+  color: $color-surface;
+  display: inline-block;
+  font-size: 1.55rem;
+}
+
+.site-footer__identity > p,
+.site-footer__contact p {
+  color: rgba($color-surface, 0.72);
+  line-height: 1.7;
+  margin: $space-2 0 0;
+  max-width: 320px;
+}
+
+.site-footer__main h2 {
+  color: $color-accent;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  margin: 0 0 $space-2;
+  text-transform: uppercase;
+}
+
+.site-footer__main nav {
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.site-footer__main nav a,
+.site-footer__contact a {
+  color: rgba($color-surface, 0.84);
+  line-height: 1.6;
+  transition: color $transition;
+}
+
+.site-footer__main nav a:hover,
+.site-footer__contact a:hover {
+  color: $color-accent;
+}
+
+.site-footer__contact address {
+  display: flex;
+  flex-direction: column;
+  font-style: normal;
+  gap: 10px;
+}
+
+.site-footer__contact p {
+  margin: 0 0 2px;
+}
+
+.site-footer__bottom {
+  align-items: center;
+  border-top: 1px solid rgba($color-surface, 0.2);
+  display: flex;
+  gap: $space-2;
+  justify-content: space-between;
+  margin-top: $space-5;
+  padding-top: $space-2;
+}
+
+.site-footer__bottom > p,
+.site-footer__bottom ul {
+  color: rgba($color-surface, 0.68);
+  font-size: 0.78rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.site-footer__bottom ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-3;
+  list-style: none;
+  padding: 0;
 }
 
 @media (max-width: $breakpoint-mobile) {
@@ -143,14 +236,25 @@
   }
 
   .site-footer__inner {
-    align-items: flex-start;
-    flex-direction: column;
-    gap: $space-2;
     padding-block: $space-3;
   }
 
-  .site-footer nav {
-    flex-wrap: wrap;
+  .site-footer__main {
+    gap: $space-3;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .site-footer__identity {
+    grid-column: 1 / -1;
+  }
+
+  .site-footer__bottom {
+    align-items: flex-start;
+    flex-direction: column;
+    margin-top: $space-3;
+  }
+
+  .site-footer__bottom ul {
     gap: $space-2;
   }
 }

@@ -23,7 +23,7 @@
 }
 
 .itinerary-detail__breadcrumb a:hover {
-  color: #762f39;
+  color: $color-primary-hover;
 }
 
 .itinerary-detail__breadcrumb span:last-child {
@@ -47,7 +47,7 @@
 }
 
 .itinerary-detail-hero__image {
-  background: #35654e;
+  background: $color-forest;
   margin: 0;
   min-height: 560px;
   overflow: hidden;
@@ -64,7 +64,7 @@
 
 .itinerary-detail-hero__image--placeholder {
   align-items: end;
-  background: linear-gradient(135deg, $color-primary 0%, #35654e 54%, $color-accent 180%);
+  background: linear-gradient(135deg, $color-forest 0%, $color-forest-hover 54%, $color-accent 180%);
   display: flex;
   padding: $space-4;
 }

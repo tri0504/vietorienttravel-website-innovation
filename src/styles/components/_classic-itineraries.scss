@@ -105,7 +105,7 @@
 }
 
 .classic-itinerary-card__image {
-  background: $color-primary;
+  background: $color-forest;
   display: block;
   min-height: 300px;
   overflow: hidden;
@@ -126,7 +126,7 @@
 
 .classic-itinerary-card__image--placeholder {
   align-items: end;
-  background: linear-gradient(135deg, $color-primary 0%, #35654e 55%, $color-accent 180%);
+  background: linear-gradient(135deg, $color-forest 0%, $color-forest-hover 55%, $color-accent 180%);
   display: flex;
   padding: $space-4;
 }

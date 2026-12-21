@@ -5,7 +5,7 @@
 .hero {
   // The custom property lets the real Vietnam image be swapped in later without rewriting this partial.
   align-items: center;
-  background-color: $color-primary;
+  background-color: $color-forest;
   background-image: var(--hero-image, none);
   background-position: 68% center;
   background-repeat: no-repeat;
